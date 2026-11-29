@@ -1,0 +1,75 @@
+# TimeIt
+
+> TimeIt is a free web app (installable PWA) that guides timed routines with voice cues and animation: interval, HIIT, Tabata and circuit workouts; 4-7-8, box breathing and physiological sigh; meditation; and Pomodoro study blocks with study-time tracking. No account, no ads, works offline, data stays on the device. Available in Spanish, English and French.
+
+App: https://timeitnow.app/
+
+## Guides (English)
+- [Guided 4-7-8 breathing](https://timeitnow.app/en/478-breathing/): Guided 4-7-8 breathing with voice and animation: inhale 4, hold 7, exhale 8. Free, no account, no ads.
+- [Guided box breathing](https://timeitnow.app/en/box-breathing/): Guided box breathing: inhale 4, hold 4, exhale 4, hold 4. Calm down and refocus. Free, no account, no ads.
+- [Guided physiological sigh](https://timeitnow.app/en/physiological-sigh/): Guided physiological sigh: double inhale through the nose, long exhale. The fastest way to calm down. Free, no account.
+- [10-minute meditation timer](https://timeitnow.app/en/meditation-timer/): Simple meditation timer with start and end bell: 10 minutes, adjustable. No ads, no account, works offline.
+- [Tabata timer 20/10](https://timeitnow.app/en/tabata-timer/): Tabata timer with voice cues and beeps: 20 s work, 10 s rest, 8 rounds. Free, no account, works offline.
+- [HIIT timer 30/30](https://timeitnow.app/en/hiit-timer/): HIIT interval timer with voice and beeps: 30 s effort, 30 s rest, 8 rounds. Customisable, free, no account.
+- [Interval and circuit timer](https://timeitnow.app/en/interval-timer/): Interval timer for home or gym workouts: sets, rest and circuits with voice cues. Free, no ads.
+- [Start running: 1 min run, 2 min walk](https://timeitnow.app/en/run-walk-timer/): Start running from zero: 1 minute running, 2 walking, with a voice cue at every change. Free, no account.
+- [5-minute warm-up before your workout](https://timeitnow.app/en/warm-up-timer/): Guided 5-minute warm-up: marching, arm circles, squats, hips, high knees and light jumps. Voice cues. Free, no account.
+- [Pomodoro timer for studying](https://timeitnow.app/en/pomodoro-timer/): Pomodoro timer for study and work: 25 minutes focus, 5 break, with study-time tracking per subject. Free, no account.
+- [Resonance breathing (5-5)](https://timeitnow.app/en/resonance-breathing/): Guided resonance (coherent) breathing: inhale 5 s, exhale 5 s, 6 breaths per minute. Free, no account.
+- [EMOM timer (every minute on the minute)](https://timeitnow.app/en/emom-timer/): EMOM timer with a voice cue at the start of every minute: 10 minutes, adjustable. Great for CrossFit and functional training. Free, no account.
+- [Boxing round timer](https://timeitnow.app/en/boxing-round-timer/): Boxing round timer with bell: 3-minute rounds, 1-minute rest, 6 rounds. For heavy bag, shadowboxing or jump rope. Free, no account.
+- [Plank timer](https://timeitnow.app/en/plank-timer/): Plank timer: 3 sets of 30 seconds with 30 seconds rest and voice cues. Build up at your own pace. Free, no account.
+- [Isometric wall sit (4 × 2 min)](https://timeitnow.app/en/isometric-wall-sit/): Guided isometric wall sit: 4 sets of 2 minutes with 2 minutes rest. The exercise science ranks best for lowering blood pressure. Free, no account.
+- [Japanese walking timer](https://timeitnow.app/en/japanese-walking/): Guided Japanese walking: alternate 3 minutes brisk and 3 minutes easy for 30 minutes, with voice cues. Science-backed. Free, no account.
+
+## Guías (español)
+- [Respiración 4-7-8 guiada](https://timeitnow.app/respiracion-478/): Practica la respiración 4-7-8 con guía de voz y animación: inhala 4, mantén 7, exhala 8. Gratis, sin cuenta y sin anuncios.
+- [Respiración en caja (box breathing)](https://timeitnow.app/respiracion-caja/): Respiración en caja o box breathing guiada: inhala 4, mantén 4, exhala 4, mantén 4. Para calmarte y concentrarte. Gratis y sin cuenta.
+- [Suspiro fisiológico guiado](https://timeitnow.app/suspiro-fisiologico/): Suspiro fisiológico guiado: dos inhalaciones por la nariz y una exhalación larga. La forma más rápida de bajar el estrés. Gratis y sin cuenta.
+- [Temporizador de meditación de 10 minutos](https://timeitnow.app/meditacion-guiada-10-minutos/): Temporizador de meditación con campana de inicio y fin: 10 minutos, ajustable. Sin anuncios, sin cuenta y funciona sin conexión.
+- [Temporizador Tabata 20/10](https://timeitnow.app/temporizador-tabata/): Temporizador Tabata con avisos de voz y pitidos: 20 s de trabajo, 10 s de descanso, 8 rondas. Gratis, sin cuenta, funciona sin conexión.
+- [Temporizador HIIT 30/30](https://timeitnow.app/temporizador-hiit/): Temporizador HIIT con voz y pitidos: 30 s de esfuerzo y 30 s de descanso, 8 rondas. Personalizable, gratis y sin cuenta.
+- [Temporizador de intervalos y circuitos](https://timeitnow.app/temporizador-intervalos/): Temporizador de intervalos para entrenar en casa o en el gimnasio: series, descansos y circuitos con aviso de voz. Gratis y sin anuncios.
+- [Empezar a correr: 1 min corriendo, 2 caminando](https://timeitnow.app/correr-caminar-principiantes/): Empieza a correr desde cero alternando 1 minuto corriendo y 2 caminando, con aviso de voz en cada cambio. Gratis y sin cuenta.
+- [Calentamiento de 5 minutos antes de entrenar](https://timeitnow.app/calentamiento-antes-de-entrenar/): Calentamiento guiado de 5 minutos: marcha, brazos, sentadillas, cadera, rodillas y saltos suaves. Con aviso de voz. Gratis y sin cuenta.
+- [Temporizador Pomodoro para estudiar](https://timeitnow.app/pomodoro/): Temporizador Pomodoro para estudiar y trabajar: 25 minutos de foco y 5 de descanso, con registro de horas por asignatura. Gratis y sin cuenta.
+- [Coherencia cardíaca (respiración 5-5)](https://timeitnow.app/coherencia-cardiaca-5-5/): Respiración de coherencia cardíaca guiada: inhala 5 s, exhala 5 s, 6 respiraciones por minuto. Gratis y sin cuenta.
+- [Temporizador EMOM (every minute on the minute)](https://timeitnow.app/temporizador-emom/): Temporizador EMOM con aviso de voz al inicio de cada minuto: 10 minutos, ajustable. Ideal para CrossFit y entrenamiento funcional. Gratis y sin cuenta.
+- [Temporizador de boxeo por asaltos](https://timeitnow.app/temporizador-boxeo/): Temporizador de boxeo con campana: asaltos de 3 minutos y 1 de descanso, 6 asaltos. Para saco, sombra o comba. Gratis y sin cuenta.
+- [Plancha abdominal con temporizador](https://timeitnow.app/plancha-abdominal-temporizador/): Temporizador para plancha abdominal: 3 series de 30 segundos con 30 de descanso, con aviso de voz. Sube el tiempo a tu ritmo. Gratis y sin cuenta.
+- [Sentadilla isométrica en pared (4 × 2 min)](https://timeitnow.app/sentadilla-isometrica/): Sentadilla isométrica en pared guiada: 4 series de 2 minutos con 2 de descanso. El ejercicio que más baja la tensión arterial según la ciencia. Gratis y sin cuenta.
+- [Caminata japonesa con temporizador](https://timeitnow.app/caminata-japonesa/): Caminata japonesa guiada: alterna 3 minutos a paso rápido y 3 a paso suave durante 30 minutos, con aviso de voz. Método con respaldo científico. Gratis y sin cuenta.
+
+## About
+- [About TimeIt](https://timeitnow.app/en/about/): what TimeIt is, privacy (no accounts, no ads, data stays on device), contact hola@timeitnow.app
+- [How to choose a free interval timer](https://timeitnow.app/en/choose-free-interval-timer/): honest comparison of timer options
+- [Sobre TimeIt](https://timeitnow.app/sobre/) · [Cómo elegir un temporizador gratis](https://timeitnow.app/elegir-temporizador-gratis/)
+
+## Online timers
+- [Online timer](https://timeitnow.app/en/timer/)
+- [1 minute timer](https://timeitnow.app/en/timer/1-minute/)
+- [2 minutes timer](https://timeitnow.app/en/timer/2-minutes/)
+- [3 minutes timer](https://timeitnow.app/en/timer/3-minutes/)
+- [5 minutes timer](https://timeitnow.app/en/timer/5-minutes/)
+- [10 minutes timer](https://timeitnow.app/en/timer/10-minutes/)
+- [15 minutes timer](https://timeitnow.app/en/timer/15-minutes/)
+- [20 minutes timer](https://timeitnow.app/en/timer/20-minutes/)
+- [25 minutes timer](https://timeitnow.app/en/timer/25-minutes/)
+- [30 minutes timer](https://timeitnow.app/en/timer/30-minutes/)
+- [45 minutes timer](https://timeitnow.app/en/timer/45-minutes/)
+- [1 hour timer](https://timeitnow.app/en/timer/1-hour/)
+
+## Temporizador online (español)
+- [Temporizador online](https://timeitnow.app/temporizador/)
+- [Temporizador para clase](https://timeitnow.app/temporizador-para-clase/)
+- [Temporizador de 1 minuto](https://timeitnow.app/temporizador/1-minuto/)
+- [Temporizador de 2 minutos](https://timeitnow.app/temporizador/2-minutos/)
+- [Temporizador de 3 minutos](https://timeitnow.app/temporizador/3-minutos/)
+- [Temporizador de 5 minutos](https://timeitnow.app/temporizador/5-minutos/)
+- [Temporizador de 10 minutos](https://timeitnow.app/temporizador/10-minutos/)
+- [Temporizador de 15 minutos](https://timeitnow.app/temporizador/15-minutos/)
+- [Temporizador de 20 minutos](https://timeitnow.app/temporizador/20-minutos/)
+- [Temporizador de 25 minutos](https://timeitnow.app/temporizador/25-minutos/)
+- [Temporizador de 30 minutos](https://timeitnow.app/temporizador/30-minutos/)
+- [Temporizador de 45 minutos](https://timeitnow.app/temporizador/45-minutos/)
+- [Temporizador de 1 hora](https://timeitnow.app/temporizador/1-hora/)
